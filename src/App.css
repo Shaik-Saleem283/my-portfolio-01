@@ -1,38 +1,101 @@
-.App {
-  text-align: center;
+/* Global Styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* slate-50 */
+    color: #334155; /* slate-700 */
+    margin: 0;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Main Content Wrapper */
+main {
+    max-width: 80rem; /* max-w-5xl (1280px) */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem; /* px-4 */
+    padding-right: 1rem; /* px-4 */
+    padding-top: 3rem; /* py-12 */
+    padding-bottom: 3rem; /* py-12 */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+@media (min-width: 640px) { /* sm:px-6 */
+    main {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+@media (min-width: 768px) { /* md:py-20 */
+    main {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
 }
 
-.App-link {
-  color: #61dafb;
+@media (min-width: 1024px) { /* lg:px-8 */
+    main {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Section Title Underline Style (used in MainContent) */
+.section-title {
+    position: relative;
+    padding-bottom: 0.5rem;
+    margin-bottom: 2rem;
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 700; /* font-bold */
+    color: #1e293b; /* slate-800 */
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background-color: #2563eb; /* blue-600 */
+    border-radius: 2px;
+}
+
+/* Footer Styles */
+.footer {
+    background-color: #1e293b; /* slate-800 */
+    color: #ffffff;
+}
+
+.footer-content {
+    max-width: 80rem; /* max-w-5xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem; /* px-4 */
+    padding-right: 1rem; /* px-4 */
+    padding-top: 1.5rem; /* py-6 */
+    padding-bottom: 1.5rem; /* py-6 */
+    text-align: center;
+}
+
+@media (min-width: 640px) { /* sm:px-6 */
+    .footer-content {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+}
+
+@media (min-width: 1024px) { /* lg:px-8 */
+    .footer-content {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+.footer-text {
+    font-size: 0.875rem; /* text-sm */
+    color: #94a3b8; /* slate-400 */
+    margin-top: 0.5rem; /* mt-2 */
 }
